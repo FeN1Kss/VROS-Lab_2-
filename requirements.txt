@@ -1,0 +1,7 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+psycopg[binary]==3.2.13
+alembic==1.14.0
+SQLAlchemy==2.0.36
+dependency-injector==4.49.1
+prometheus-client==0.21.1
